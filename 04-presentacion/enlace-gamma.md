@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Seguimiento-y-acompanamiento-de-trayectorias-wp25peflzlld2ku
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
